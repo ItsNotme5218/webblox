@@ -1,0 +1,16 @@
+{
+  "name": "webblox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "fetch:vendor": "node scripts/fetch-webclient.mjs",
+    "fetch:vendor:core": "node scripts/fetch-webclient.mjs --core-only"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}

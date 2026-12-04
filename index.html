@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11131b">
+  <title>Webblox</title>
+</head>
+<body>
+  <main id="launcher">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">W</span><span>webblox</span></div>
+      <span class="tag">BROWSER PLAYER · EXPERIMENTAL</span>
+    </header>
+    <section class="launch-card">
+      <div class="eyebrow">ROBLOX WEB CLIENT</div>
+      <h1>Play Roblox<br><span>in your browser.</span></h1>
+      <p class="intro">Enter a Roblox experience link or its place ID to prepare a session.</p>
+      <form id="launch-form">
+        <label for="place-input">Experience link or place ID</label>
+        <div class="input-row">
+          <input id="place-input" autocomplete="off" spellcheck="false"
+            placeholder="https://www.roblox.com/games/… or place ID" required>
+          <button type="submit">Launch <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+      <div id="launcher-status" role="status">Checking for the WebClient engine…</div>
+      <div class="note">The official WebClient vendor files must be downloaded before the player can start.</div>
+    </section>
+    <footer>Independent community project. Not affiliated with Roblox Corporation.</footer>
+  </main>
+
+  <section id="player" hidden aria-label="Roblox player">
+    <div id="loading-overlay">
+      <div class="loading-card">
+        <div class="spinner"></div>
+        <div id="status">Starting Webblox…</div>
+        <div class="loading-error-panel" hidden>
+          <h2 id="loading-error-title">Unable to start</h2>
+          <p id="loading-error-message"></p>
+          <code id="loading-error-code"></code>
+          <button id="loading-error-leave" type="button">Back</button>
+        </div>
+        <button id="loading-cancel" type="button">Cancel</button>
+        <div id="loading-experience-name"></div>
+        <div id="loading-experience-creator"></div>
+        <div id="loading-experience-thumbnail"></div>
+      </div>
+    </div>
+    <canvas id="canvas" tabindex="0"></canvas>
+    <div id="input-container">
+      <textarea id="input-textarea" aria-label="Chat input"></textarea>
+      <input id="input-input" aria-label="Player input">
+    </div>
+    <div id="server" hidden></div>
+    <div id="proxyenabled" hidden></div>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

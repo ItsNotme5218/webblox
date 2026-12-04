@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Webblox Player</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="player-body">
+  <section id="player">
+    <div id="loading-overlay">
+      <div class="loading-card">
+        <div class="spinner"></div>
+        <div id="status">Preparing Roblox WebClient…</div>
+        <div class="loading-error-panel" hidden>
+          <h2 id="loading-error-title">Unable to start</h2>
+          <p id="loading-error-message"></p>
+          <code id="loading-error-code"></code>
+          <button id="loading-error-leave" type="button">Back</button>
+        </div>
+        <button id="loading-cancel" type="button">Cancel</button>
+        <div id="loading-experience-name"></div>
+        <div id="loading-experience-creator"></div>
+        <div id="loading-experience-thumbnail"></div>
+      </div>
+    </div>
+    <canvas id="canvas" tabindex="0"></canvas>
+    <div id="input-container">
+      <textarea id="input-textarea" aria-label="Chat input"></textarea>
+      <input id="input-input" aria-label="Player input">
+    </div>
+    <div id="server" hidden></div>
+    <div id="proxyenabled" hidden></div>
+  </section>
+  <script type="module" src="/src/player.js"></script>
+</body>
+</html>
